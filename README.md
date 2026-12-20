@@ -1,6 +1,3 @@
-# sertao-populacao
-Dashboard de análise populacional dos municípios do Sertão Paraibano
-
 # População em Dados | Sertão Paraibano
 
 Dashboard interativo desenvolvido para analisar
