@@ -48,7 +48,7 @@ Execute:
 
 streamlit run app.py
 
-## 👨‍💻 Desenvolvedor
+## Desenvolvedor
 
 Romário Morais
 
