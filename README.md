@@ -22,7 +22,7 @@ e as estimativas populacionais de 2026.
 - Plotly
 - Streamlit
 
-## 📈 Funcionalidades
+## Funcionalidades
 
 - Comparação populacional
 - Cálculo de variação percentual
@@ -30,7 +30,7 @@ e as estimativas populacionais de 2026.
 - Filtros por município
 - Exportação de dados em CSV
 
-## 📚 Fonte dos dados
+## Fonte dos dados
 
 IBGE - Instituto Brasileiro de Geografia
 e Estatística.
@@ -38,7 +38,7 @@ e Estatística.
 Os valores de 2022 são censitários.
 Os valores de 2026 são estimativas.
 
-## 🚀 Como executar
+## Como executar
 
 Instale as dependências:
 
